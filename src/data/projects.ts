@@ -13,12 +13,23 @@ export type Project = {
     domain: string;
     url: string;
     image: string;
-    kind: 'web' | 'ssr' | 'sso' | 'ai' | 'event' | 'booking' | 'cabinet';
+    kind: 'web' | 'ssr' | 'sso' | 'ai' | 'event' | 'conference' | 'booking' | 'cabinet';
     stack: string[];
     featured?: boolean;
 };
 
 export const PROJECTS: Project[] = [
+    {
+        id: 'anjumanlar',
+        org: 'integrum',
+        name: 'Anjumanlar',
+        domain: 'anjumanlar.uz',
+        url: 'https://anjumanlar.uz',
+        image: '/projects/anjumanlar.webp',
+        kind: 'conference',
+        featured: true,
+        stack: ['Next.js App Router', 'TypeScript', 'SSR', 'Ant Design', 'Tailwind CSS', 'next-themes', 'Science ID SSO'],
+    },
     {
         id: 'slib',
         org: 'integrum',

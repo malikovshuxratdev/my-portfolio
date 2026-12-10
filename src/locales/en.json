@@ -36,7 +36,7 @@
         "projects": {
             "eyebrow": "Selected work",
             "title": "Platforms in production",
-            "lead": "Public portals, personal cabinets and admin panels of Uzbekistan's science and innovation ecosystem — the ilmiy.uz platforms and InnoWeek at the Innovation Development Agency; slib.uz, Anticopy, Tripogram and E-Taqriz delivered with the Integrum team. All live today.",
+            "lead": "Public portals, personal cabinets and admin panels of Uzbekistan's science and innovation ecosystem — the ilmiy.uz platforms and InnoWeek at the Innovation Development Agency; Anjumanlar, slib.uz, Anticopy, Tripogram and E-Taqriz delivered with the Integrum team. All live today.",
             "note": "These are the best known of them; the full set runs to more than 15 platforms, plus the internal admin panels behind each portal.",
             "visit": "Visit site",
             "live": "Live"
@@ -75,7 +75,7 @@
         "ida": {
             "role": "Frontend Developer",
             "type": "Full-time · Offline",
-            "summary": "The agency under the Ministry of Higher Education, Science and Innovation. Frontend of the national science and innovation ecosystem: public portals, personal cabinets and admin panels for researchers, universities and state bodies. Role within the Integrum team — the ilmiy.uz platforms and InnoWeek are the agency's own; slib.uz, Anticopy, Tripogram and E-Taqriz were delivered together with Integrum.",
+            "summary": "The agency under the Ministry of Higher Education, Science and Innovation. Frontend of the national science and innovation ecosystem: public portals, personal cabinets and admin panels for researchers, universities and state bodies. Role within the Integrum team — the ilmiy.uz platforms and InnoWeek are the agency's own; anjumanlar.uz, slib.uz, Anticopy, Tripogram and E-Taqriz were delivered together with Integrum.",
             "bullets": [
                 "Frontends of 15+ production platforms on React, Next.js and TypeScript — from project setup and architecture to release and support.",
                 "Figma designs turned into responsive, accessible, multilingual interfaces; shared component libraries on shadcn/ui, Radix UI, Ant Design and Tailwind CSS with design tokens, so new pages are assembled from ready blocks.",
@@ -121,7 +121,12 @@
             "ai": "AI detection",
             "event": "Event platform",
             "booking": "Online booking",
-            "cabinet": "Personal cabinet"
+            "cabinet": "Personal cabinet",
+            "conference": "Conference platform"
+        },
+        "anjumanlar": {
+            "title": "Scientific conferences in one system",
+            "description": "From call for papers to published proceedings in one place: paper and abstract submission, plagiarism and AI-text checks, peer review, payment and certificates. 3,500+ conferences from 380 organisations, sign-in through Science ID, and a site generated for each conference on the organiser's own domain."
         },
         "myilmiy": {
             "title": "Single personal cabinet for researchers",

@@ -36,7 +36,7 @@
         "projects": {
             "eyebrow": "Tanlangan ishlar",
             "title": "Production'dagi platformalar",
-            "lead": "O'zbekiston ilm-fan va innovatsiya ekotizimining ochiq portallari, shaxsiy kabinetlari va admin panellari — ilmiy.uz platformalari va InnoWeek Innovatsion rivojlanish agentligida; slib.uz, Anticopy, Tripogram va E-Taqriz Integrum jamoasi bilan. Barchasi bugun ishlamoqda.",
+            "lead": "O'zbekiston ilm-fan va innovatsiya ekotizimining ochiq portallari, shaxsiy kabinetlari va admin panellari — ilmiy.uz platformalari va InnoWeek Innovatsion rivojlanish agentligida; Anjumanlar, slib.uz, Anticopy, Tripogram va E-Taqriz Integrum jamoasi bilan. Barchasi bugun ishlamoqda.",
             "note": "Bular ulardan eng mashhurlari; umumiy soni 15 tadan ziyod, bundan tashqari har bir portal ortidagi ichki admin panellar ham bor.",
             "visit": "Saytga o'tish",
             "live": "Jonli"
@@ -75,7 +75,7 @@
         "ida": {
             "role": "Frontend dasturchi",
             "type": "To'liq stavka · Offline",
-            "summary": "Oliy ta'lim, fan va innovatsiyalar vazirligi huzuridagi agentlik. Milliy ilm-fan va innovatsiya ekotizimi frontendi: tadqiqotchilar, universitetlar va davlat organlari uchun ochiq portallar, shaxsiy kabinetlar va admin panellar. Integrum jamoasi tarkibida — ilmiy.uz platformalari va InnoWeek agentlikning o'zi uchun, slib.uz, Anticopy, Tripogram va E-Taqriz esa Integrum bilan birga qurilgan.",
+            "summary": "Oliy ta'lim, fan va innovatsiyalar vazirligi huzuridagi agentlik. Milliy ilm-fan va innovatsiya ekotizimi frontendi: tadqiqotchilar, universitetlar va davlat organlari uchun ochiq portallar, shaxsiy kabinetlar va admin panellar. Integrum jamoasi tarkibida — ilmiy.uz platformalari va InnoWeek agentlikning o'zi uchun, anjumanlar.uz, slib.uz, Anticopy, Tripogram va E-Taqriz esa Integrum bilan birga qurilgan.",
             "bullets": [
                 "React, Next.js va TypeScript'dagi 15+ production platforma frontendi — loyihani sozlash va arxitekturadan tortib reliz va qo'llab-quvvatlashgacha.",
                 "Figma dizaynlaridan moslashuvchan, a11y talablariga mos va ko'p tilli interfeyslar; shadcn/ui, Radix UI, Ant Design va Tailwind CSS asosida dizayn tokenli umumiy komponent kutubxonalari — yangi sahifalar tayyor bloklardan yig'iladi.",
@@ -121,7 +121,12 @@
             "ai": "AI aniqlash",
             "event": "Tadbir platformasi",
             "booking": "Onlayn bron",
-            "cabinet": "Shaxsiy kabinet"
+            "cabinet": "Shaxsiy kabinet",
+            "conference": "Anjumanlar platformasi"
+        },
+        "anjumanlar": {
+            "title": "Ilmiy anjumanlar yagona tizimda",
+            "description": "Arizadan to'plamgacha — bitta tizimda: maqola va tezis qabul qilish, plagiat va AI-matn tekshiruvi, taqriz, to'lov va sertifikat. 380 tashkilotdan 3 500 dan ortiq anjuman, Science ID orqali kirish hamda har bir anjuman uchun tashkilot domenida avtomatik yaratiladigan sayt."
         },
         "myilmiy": {
             "title": "Tadqiqotchilar uchun yagona shaxsiy kabinet",
