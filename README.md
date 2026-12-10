@@ -23,6 +23,7 @@ src/
   locales/      en.json, uz.json
 public/
   projects/     live screenshots of each platform (WebP)
+resume/         source of the resume PDF: resume.html, fonts, photo, build script
 ```
 
 Content lives in `src/data/*` and the copy in `src/locales/*`, so adding a project or a job means editing data, not components.
@@ -34,6 +35,14 @@ npm install
 npm run dev       # http://localhost:5173
 npm run build     # typecheck + production build to dist/
 npm run preview   # serve the production build
+```
+
+## Resume
+
+`public/Shukhrat_Malikov_Resume.pdf` is generated from `resume/resume.html`. Edit the HTML, then rebuild the PDF with headless Chromium (needs Playwright):
+
+```bash
+node resume/build.cjs
 ```
 
 ## Deployment

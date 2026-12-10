@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Shukhrat Malikov — Frontend Developer — Resume</title>
+        <style>
+            @font-face {
+                font-family: 'Poppins';
+                font-weight: 500;
+                src: url('fonts/poppins-latin-500-normal.woff2') format('woff2');
+            }
+            @font-face {
+                font-family: 'Poppins';
+                font-weight: 700;
+                src: url('fonts/poppins-latin-700-normal.woff2') format('woff2');
+            }
+            @font-face {
+                font-family: 'Carlito';
+                font-weight: 400;
+                src: url('fonts/carlito-latin-400-normal.woff2') format('woff2');
+            }
+            @font-face {
+                font-family: 'Carlito';
+                font-weight: 700;
+                src: url('fonts/carlito-latin-700-normal.woff2') format('woff2');
+            }
+
+            :root {
+                --ink: #1b2430;
+                --accent: #2f4a63;
+                --muted: #5c6875;
+                --rule: #d3dae1;
+                --sep: #b8c0c8;
+                --label: 102pt; /* left column: dates, section and skill names */
+            }
+
+            @page {
+                size: A4;
+                margin: 30pt 37pt 28pt;
+            }
+
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            body {
+                font-family: 'Carlito', sans-serif;
+                font-size: 9.6pt;
+                line-height: 12.75pt;
+                color: var(--ink);
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            a {
+                color: inherit;
+                text-decoration: none;
+            }
+
+            h1,
+            h2,
+            h3 {
+                font-family: 'Poppins', sans-serif;
+                letter-spacing: -0.01em;
+            }
+
+            /* ---------- Header ---------- */
+            .head {
+                display: grid;
+                grid-template-columns: var(--label) 1fr;
+            }
+            .photo {
+                width: 84pt;
+                height: 112pt;
+                object-fit: cover;
+                border: 0.75pt solid var(--rule);
+                border-radius: 6pt;
+            }
+            h1 {
+                font-size: 23pt;
+                line-height: 27pt;
+                font-weight: 700;
+                margin-top: -3.8pt;
+            }
+            .sub {
+                font-family: 'Poppins', sans-serif;
+                font-size: 11.2pt;
+                line-height: 15pt;
+                font-weight: 500;
+                color: var(--accent);
+                margin-top: 1.5pt;
+            }
+            .summary {
+                margin-top: 7.8pt;
+            }
+            .contacts {
+                display: grid;
+                grid-template-columns: 214pt 1fr;
+                row-gap: 1.45pt;
+                margin-top: 9pt;
+                padding-top: 6.4pt;
+                border-top: 0.75pt solid var(--rule);
+            }
+            .contacts div {
+                display: grid;
+                grid-template-columns: 40.5pt 1fr;
+            }
+            .contacts dt {
+                font-size: 9.19pt;
+                color: var(--muted);
+            }
+            .contacts dd {
+                font-weight: 700;
+            }
+
+            /* ---------- Sections ---------- */
+            .sec-head {
+                display: grid;
+                grid-template-columns: var(--label) 1fr;
+                align-items: center;
+                margin-top: 9pt;
+                margin-bottom: 6pt;
+            }
+            .sec-head:has(+ .job) {
+                margin-bottom: 4pt;
+            }
+            .head + section .sec-head {
+                margin-top: 10.5pt;
+            }
+            .sec-head::after {
+                content: '';
+                border-top: 0.75pt solid var(--rule);
+                transform: translateY(0.4pt);
+            }
+            h2 {
+                font-size: 11.8pt;
+                line-height: 15pt;
+                font-weight: 700;
+                color: var(--accent);
+            }
+
+            .row {
+                display: grid;
+                grid-template-columns: var(--label) 1fr;
+            }
+
+            /* ---------- Jobs ---------- */
+            .job + .job {
+                margin-top: 10.5pt;
+            }
+            /* The padding keeps the role title's tall glyphs (the "/" in Poppins) inside the job's box,
+               so a job that starts a page doesn't paint a sliver of itself onto the page before. */
+            .job {
+                padding-top: 2pt;
+                break-inside: avoid;
+            }
+            .nowrap {
+                white-space: nowrap;
+            }
+            .when b {
+                display: block;
+            }
+            .when span {
+                color: var(--muted);
+            }
+            h3 {
+                font-size: 11.2pt;
+                line-height: 13.5pt;
+                font-weight: 500;
+                margin-top: -0.8pt;
+            }
+            .org {
+                margin-top: 1pt;
+            }
+            .org b {
+                font-weight: 700;
+            }
+            .org .sep {
+                color: var(--sep);
+                margin: 0 4.5pt;
+            }
+            .org a {
+                color: var(--accent);
+            }
+            .desc {
+                color: var(--muted);
+                margin-top: 3.75pt;
+            }
+            ul {
+                list-style: none;
+                margin-top: 4.5pt;
+            }
+            li {
+                position: relative;
+                padding-left: 11.3pt;
+                break-inside: avoid;
+            }
+            li + li {
+                margin-top: 2.25pt;
+            }
+            li::before {
+                content: '';
+                position: absolute;
+                left: 0;
+                top: 5.85pt;
+                width: 4.25pt;
+                height: 4.25pt;
+                border-radius: 1pt;
+                background: var(--accent);
+            }
+            .stack {
+                font-size: 9.3pt;
+                color: var(--muted);
+                margin-top: 4.5pt;
+            }
+            .stack b {
+                color: var(--accent);
+            }
+
+            /* Platforms grid under the current role */
+            .platforms {
+                display: grid;
+                grid-template-columns: 214pt 1fr;
+                margin-top: 5.5pt;
+                break-inside: avoid;
+            }
+            .platforms h4 {
+                font-size: 9.6pt;
+                font-weight: 700;
+                margin-bottom: 1.5pt;
+            }
+            .platforms p {
+                font-size: 9.3pt;
+                line-height: 14.6pt;
+            }
+            .platforms p b {
+                color: var(--accent);
+            }
+
+            /* ---------- Skills and the one-line sections ---------- */
+            .skills .row + .row {
+                margin-top: 3pt;
+            }
+            .label {
+                font-weight: 700;
+            }
+            .inline {
+                display: grid;
+                grid-template-columns: var(--label) 1fr;
+                align-items: baseline;
+                margin-top: 13pt;
+            }
+            .inline > div {
+                border-top: 0.75pt solid var(--rule);
+                padding-top: 4.5pt;
+            }
+            .inline h2 {
+                padding-top: 4.5pt;
+            }
+        </style>
+    </head>
+    <body>
+        <header class="head">
+            <img class="photo" src="photo.jpg" alt="Shukhrat Malikov" />
+            <div>
+                <h1>Shukhrat Malikov</h1>
+                <p class="sub">Frontend Developer — React, Next.js, React Native, TypeScript</p>
+                <p class="summary">
+                    Frontend developer with 4 years of commercial experience in React, Next.js,
+                    React Native and TypeScript. Frontends of Uzbekistan's national science and
+                    innovation platforms, with the full path to production: component architecture
+                    from Figma, API integration, SSR and SEO, then Docker, nginx and CI/CD. AI
+                    agents and MCP in the daily workflow, and interfaces where AI does the work for
+                    the user.
+                </p>
+                <dl class="contacts">
+                    <div>
+                        <dt>Email</dt>
+                        <dd>
+                            <a href="mailto:malikovsh.developer@gmail.com"
+                                >malikovsh.developer@gmail.com</a
+                            >
+                        </dd>
+                    </div>
+                    <div>
+                        <dt>Phone</dt>
+                        <dd><a href="tel:+998770263226">+998 77 026 32 26</a></dd>
+                    </div>
+                    <div>
+                        <dt>Portfolio</dt>
+                        <dd>
+                            <a href="https://malikovsh.vercel.app/">https://malikovsh.vercel.app</a>
+                        </dd>
+                    </div>
+                    <div>
+                        <dt>Location</dt>
+                        <dd>Tashkent, Uzbekistan</dd>
+                    </div>
+                </dl>
+            </div>
+        </header>
+
+        <section>
+            <div class="sec-head"><h2>Experience</h2></div>
+
+            <article class="job row">
+                <div class="when"><b>Feb 2025 – Present</b></div>
+                <div>
+                    <h3>Frontend Developer</h3>
+                    <p class="org">
+                        <b>Innovation Development Agency</b><span class="sep">|</span>Tashkent,
+                        Uzbekistan
+                    </p>
+                    <p class="desc">
+                        Government agency under the Ministry of Higher Education, Science and
+                        Innovation. Frontend of the national science and innovation ecosystem
+                        (ilmiy.uz): public portals, personal cabinets and admin panels for
+                        researchers, universities and state bodies, within the Integrum team.
+                    </p>
+                    <ul>
+                        <li>
+                            Frontends of 15+ production platforms on React, Next.js and TypeScript,
+                            from project setup and architecture to release and support.
+                        </li>
+                        <li>
+                            Figma designs turned into responsive, accessible, multilingual
+                            interfaces; shared component libraries on shadcn/ui, Radix UI, Ant
+                            Design and Tailwind CSS with design tokens, so new pages are assembled
+                            from ready blocks.
+                        </li>
+                        <li>
+                            Data layer on TanStack Query, Redux Toolkit, Zustand and Axios: typed
+                            API clients from Swagger/OpenAPI, JWT refresh interceptors, caching and
+                            invalidation, pagination, optimistic updates, unified error handling.
+                        </li>
+                        <li>
+                            Complex forms on React Hook Form and Zod/Yup (multi-step flows, dynamic
+                            fields, draft persistence, unsaved-changes guards) and analytics
+                            dashboards on Recharts and Ant Design Charts.
+                        </li>
+                        <li>
+                            SSR and SEO: Next.js App Router and Vite SSR on Express, metadata and
+                            Open Graph, sitemaps, Google Analytics, code splitting and lazy loading
+                            for a fast first load.
+                        </li>
+                        <li>
+                            Deployment end to end: Docker and Docker Compose, nginx reverse proxy,
+                            PM2, CI/CD in GitHub Actions (self-hosted runners inside a closed
+                            network) and GitLab CI, separate dev, staging and production
+                            environments on Ubuntu servers.
+                        </li>
+                        <li>
+                            AI agents in the team's workflow: project rules, agent skills and MCP
+                            integrations for Figma and Linear across triage, planning,
+                            implementation and review; UI for AI features such as AI-text detection.
+                        </li>
+                    </ul>
+                    <div class="platforms">
+                        <div>
+                            <h4>Innovation Development Agency</h4>
+                            <p>
+                                <a href="https://id.ilmiy.uz/"><b>id.ilmiy.uz</b></a> — single
+                                sign-on for the ecosystem
+                            </p>
+                            <p>
+                                <a href="https://internship.ilmiy.uz/"
+                                    ><b>internship.ilmiy.uz</b></a
+                                >
+                                — research internships
+                            </p>
+                            <p>
+                                <a href="https://akadem.ilmiy.uz/"><b>akadem.ilmiy.uz</b></a> —
+                                academic mobility programme
+                            </p>
+                            <p>
+                                <a href="https://innoweek.uz/uz"><b>innoweek.uz</b></a> — InnoWeek
+                                innovation week
+                            </p>
+                            <p>
+                                <a href="https://my.ilmiy.uz/"><b>my.ilmiy.uz</b></a> — personal
+                                cabinet for researchers
+                            </p>
+                        </div>
+                        <div>
+                            <h4>With the Integrum team</h4>
+                            <p>
+                                <a href="https://anjumanlar.uz/"><b>anjumanlar.uz</b></a> —
+                                scientific conferences platform
+                            </p>
+                            <p>
+                                <a href="https://slib.uz/"><b>slib.uz</b></a> — national scientific
+                                e-library (SSR)
+                            </p>
+                            <p>
+                                <a href="https://anticopy.uz/"><b>anticopy.uz</b></a> — plagiarism
+                                and AI-text detection
+                            </p>
+                            <p>
+                                <a href="https://etaqriz.uz/"><b>etaqriz.uz</b></a> — electronic
+                                peer review
+                            </p>
+                            <p>
+                                <a href="https://tripogram.uz/"><b>tripogram.uz</b></a> — tour
+                                search and online booking
+                            </p>
+                            <p><b>Journals platform</b> — scientific journals on Next.js</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="job row">
+                <div class="when"><b>Dec 2023 – Jan 2025</b><span>1 year 2 months</span></div>
+                <div>
+                    <h3>React / React Native Developer</h3>
+                    <p class="org">
+                        <b>Softwhere</b><span class="sep">|</span>Tashkent, Uzbekistan<span
+                            class="sep"
+                            >|</span
+                        ><a href="https://softwhere-uz-86ky.vercel.app/"
+                            >softwhere-uz-86ky.vercel.app</a
+                        >
+                    </p>
+                    <p class="desc">
+                        Software company: web and mobile apps built from scratch, plus new features
+                        for products in development.
+                    </p>
+                    <ul>
+                        <li>
+                            Web apps on React and cross-platform mobile apps on React Native and
+                            Expo, from an empty repository to a production release.
+                        </li>
+                        <li>
+                            CRUD features end to end against the backend API with React Query, Redux
+                            Toolkit and MobX;
+                            <span class="nowrap">real-time</span> updates over WebSocket.
+                        </li>
+                        <li>
+                            A stable API contract agreed with the backend team, which made frontend
+                            integration faster and more predictable.
+                        </li>
+                        <li>
+                            Critical design, functionality and performance fixes, with every release
+                            tested before it shipped — a shorter path to production.
+                        </li>
+                    </ul>
+                    <p class="stack">
+                        <b>Stack:</b> React Native, Expo, React, TypeScript, Redux Toolkit, MobX,
+                        React Query, MUI, Tailwind CSS, WebSocket
+                    </p>
+                </div>
+            </article>
+
+            <article class="job row">
+                <div class="when"><b>Sep 2022 – Nov 2023</b><span>1 year 3 months</span></div>
+                <div>
+                    <h3>React / React Native Developer</h3>
+                    <p class="org">
+                        <b>Empire Soft</b><span class="sep">|</span>Tashkent, Uzbekistan<span
+                            class="sep"
+                            >|</span
+                        ><a href="https://empire-soft.net/">empire-soft.net</a>
+                    </p>
+                    <p class="desc">
+                        E-commerce products: online store applications for web, iOS and Android.
+                    </p>
+                    <ul>
+                        <li>
+                            Online store application for iOS and Android on React Native and Expo:
+                            catalogue, search, cart and checkout flows.
+                        </li>
+                        <li>
+                            Project structure and ESLint rules that keep the codebase clean and
+                            maintainable.
+                        </li>
+                        <li>
+                            Reusable UI components and state management on React, Redux Toolkit and
+                            MobX.
+                        </li>
+                        <li>
+                            New feature proposals, input into planning and technical decisions, and
+                            bug fixes that keep shopping smooth for users.
+                        </li>
+                    </ul>
+                    <p class="stack">
+                        <b>Stack:</b> React Native, Expo, React, TypeScript, JavaScript, Redux
+                        Toolkit, MobX, Axios, Tailwind CSS, ESLint
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <section>
+            <div class="sec-head"><h2>Own project</h2></div>
+            <div class="row">
+                <div class="label">Uslub AI</div>
+                <p>
+                    AI stylist mobile app. React Native CLI client on Zustand and TanStack Query;
+                    the architecture lets the whole app run on mock data, so the product is tested
+                    end to end before the AI backend goes live.
+                </p>
+            </div>
+        </section>
+
+        <section class="skills">
+            <div class="sec-head"><h2>Skills</h2></div>
+            <div class="row">
+                <div class="label">Languages</div>
+                <p>TypeScript, JavaScript (ES2015+), HTML5, CSS3, SCSS</p>
+            </div>
+            <div class="row">
+                <div class="label">Web</div>
+                <p>
+                    React 18/19 (Hooks, Context, Suspense, custom hooks), Next.js (App Router, SSR,
+                    SSG, ISR, Metadata API), Vite, Vite SSR with Express, React Router v7, Node.js
+                </p>
+            </div>
+            <div class="row">
+                <div class="label">Mobile</div>
+                <p>
+                    React Native (CLI and Expo), EAS Build and Submit, React Navigation, App Store
+                    Connect and TestFlight, Google Play releases, Sign in with Apple, Xcode, Android
+                    Studio
+                </p>
+            </div>
+            <div class="row">
+                <div class="label">UI libraries</div>
+                <p>
+                    shadcn/ui, Radix UI, Ant Design, Material UI (MUI), Tailwind CSS, Bootstrap, CSS
+                    Modules, responsive and adaptive layout (Flexbox, Grid), theming and dark mode,
+                    design tokens, accessibility (a11y)
+                </p>
+            </div>
+            <div class="row">
+                <div class="label">State and API</div>
+                <p>
+                    Redux Toolkit, Redux Persist, Zustand, MobX, Context API; TanStack Query / React
+                    Query (caching, invalidation, prefetching, infinite queries, optimistic
+                    updates); Axios (instances, interceptors, token refresh, cancellation), Fetch
+                    API, REST API, WebSocket, Swagger / OpenAPI, Postman, JWT, OAuth 2.0, Firebase,
+                    Supabase
+                </p>
+            </div>
+            <div class="row">
+                <div class="label">Forms, charts, i18n</div>
+                <p>
+                    React Hook Form, Zod, Yup (multi-step and dynamic forms, schema validation,
+                    draft persistence); Recharts, Ant Design Charts; i18next / react-i18next
+                </p>
+            </div>
+            <div class="row">
+                <div class="label">SEO and speed</div>
+                <p>
+                    SSR / SSG, Metadata API, react-helmet-async, Open Graph, sitemap generation,
+                    Google Analytics 4, code splitting, lazy loading, memoisation and render
+                    optimisation
+                </p>
+            </div>
+            <div class="row">
+                <div class="label">Architecture</div>
+                <p>
+                    Feature-based structure, reusable component libraries, custom hooks, typed API
+                    layer, ESLint, Prettier, Conventional Commits, code review
+                </p>
+            </div>
+            <div class="row">
+                <div class="label">DevOps</div>
+                <p>
+                    Docker, Docker Compose, nginx (reverse proxy, static and SSR hosting), PM2,
+                    GitHub Actions (self-hosted runners), GitLab CI/CD, Linux (Ubuntu) servers, SSH,
+                    Vercel, MinIO (S3 storage), dev / staging / production environments
+                </p>
+            </div>
+            <div class="row">
+                <div class="label">Backend</div>
+                <p>Python (Django, FastAPI), Go, Node.js (Express), PostgreSQL, Redis</p>
+            </div>
+            <div class="row">
+                <div class="label">AI engineering</div>
+                <p>
+                    AI agents (agent skills, plugins, project rules), MCP integrations (Figma,
+                    Linear), prompt engineering, <span class="nowrap">AI-assisted</span> planning,
+                    debugging and code review, building UI for LLM-powered features
+                </p>
+            </div>
+            <div class="row">
+                <div class="label">Tools</div>
+                <p>Git, GitHub, GitLab, Figma (Dev Mode), Linear, VS Code, npm, yarn, pnpm</p>
+            </div>
+        </section>
+
+        <section class="inline">
+            <h2>Education</h2>
+            <div>
+                <b>Tashkent State Transport University</b>, Bachelor's degree, Electrical
+                Engineering (Networks), 2019 – 2023
+            </div>
+        </section>
+
+        <section class="inline">
+            <h2>Languages</h2>
+            <div>
+                <b>Uzbek</b> native, <b>English</b> Upper-Intermediate (B2), <b>Russian</b> basic
+            </div>
+        </section>
+    </body>
+</html>
