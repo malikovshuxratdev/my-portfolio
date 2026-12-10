@@ -13,10 +13,10 @@
     "hero": {
         "eyebrow": "Frontend Developer · Tashkent, Uzbekistan",
         "available": "Live",
-        "title1": "I build fast, accessible frontends",
+        "title1": "Fast, accessible frontends",
         "title2": "for web and mobile products.",
-        "lead": "Frontend developer with {{years}} years of commercial experience in React, Next.js, React Native and TypeScript. I own the full path to production: component architecture from Figma, API integration, SSR and SEO, then deployment with Docker, nginx and CI/CD.",
-        "ai": "Working with AI agents and MCP is part of my daily workflow — and I build the interfaces where AI does the work for the user.",
+        "lead": "Frontend developer with {{years}} years of commercial experience in React, Next.js, React Native and TypeScript. The full path to production: component architecture from Figma, API integration, SSR and SEO, then deployment with Docker, nginx and CI/CD.",
+        "ai": "AI agents and MCP in the daily workflow — and, in the products, interfaces where AI does the work for the user.",
         "ctaProjects": "View projects",
         "ctaResume": "Download resume",
         "stats": {
@@ -30,7 +30,7 @@
     "sections": {
         "experience": {
             "eyebrow": "Experience",
-            "title": "Where I've worked",
+            "title": "Work history",
             "lead": "Four years across a government innovation agency, a software studio and an e-commerce product company."
         },
         "projects": {
@@ -43,7 +43,7 @@
         },
         "skills": {
             "eyebrow": "Toolkit",
-            "title": "What I work with",
+            "title": "Tech stack",
             "lead": "From TypeScript and React to Docker and CI/CD — the stack behind every release."
         },
         "education": {
@@ -53,7 +53,7 @@
         "contact": {
             "eyebrow": "Contact",
             "title": "Let's build something.",
-            "lead": "Have a project, a role or just a question? Write to me — I answer within a day."
+            "lead": "Have a project, a role or just a question? Get in touch — replies within one day."
         },
         "archive": {
             "eyebrow": "Archive",
@@ -75,15 +75,15 @@
         "ida": {
             "role": "Frontend Developer",
             "type": "Full-time · Offline",
-            "summary": "The agency under the Ministry of Higher Education, Science and Innovation. Frontend of the national science and innovation ecosystem: public portals, personal cabinets and admin panels for researchers, universities and state bodies. I work as part of the Integrum team — the ilmiy.uz platforms and InnoWeek are the agency's own; slib.uz, Anticopy, Tripogram and E-Taqriz were delivered together with Integrum.",
+            "summary": "The agency under the Ministry of Higher Education, Science and Innovation. Frontend of the national science and innovation ecosystem: public portals, personal cabinets and admin panels for researchers, universities and state bodies. Role within the Integrum team — the ilmiy.uz platforms and InnoWeek are the agency's own; slib.uz, Anticopy, Tripogram and E-Taqriz were delivered together with Integrum.",
             "bullets": [
-                "Build and maintain the frontends of 15+ production platforms with React, Next.js and TypeScript, from project setup and architecture to release and support.",
-                "Turn Figma designs into responsive, accessible, multilingual interfaces; built shared component libraries on shadcn/ui, Radix UI, Ant Design and Tailwind CSS with design tokens, so new pages are assembled from ready blocks.",
-                "Design the data layer on TanStack Query, Redux Toolkit, Zustand and Axios: typed API clients from Swagger/OpenAPI, JWT refresh interceptors, caching and invalidation, pagination, optimistic updates, unified error handling.",
-                "Build complex forms with React Hook Form and Zod/Yup (multi-step flows, dynamic fields, draft persistence, unsaved-changes guards) and analytics dashboards with Recharts and Ant Design Charts.",
-                "Deliver SSR and SEO: Next.js App Router and Vite SSR on Express, metadata and Open Graph, sitemaps, Google Analytics, code splitting and lazy loading for a fast first load.",
-                "Own deployment: Docker and Docker Compose, nginx reverse proxy, PM2, CI/CD in GitHub Actions (self-hosted runners inside a closed network) and GitLab CI, separate dev, staging and production environments on Ubuntu servers.",
-                "Built the product side of the AI features, including the AI-text detector that shows a reviewer which passages a machine wrote; and brought AI agents into the team's workflow — project rules, agent skills and MCP integrations for Figma and Linear across triage, planning, implementation and review."
+                "Frontends of 15+ production platforms on React, Next.js and TypeScript — from project setup and architecture to release and support.",
+                "Figma designs turned into responsive, accessible, multilingual interfaces; shared component libraries on shadcn/ui, Radix UI, Ant Design and Tailwind CSS with design tokens, so new pages are assembled from ready blocks.",
+                "Data layer on TanStack Query, Redux Toolkit, Zustand and Axios: typed API clients from Swagger/OpenAPI, JWT refresh interceptors, caching and invalidation, pagination, optimistic updates, unified error handling.",
+                "Complex forms on React Hook Form and Zod/Yup (multi-step flows, dynamic fields, draft persistence, unsaved-changes guards) and analytics dashboards on Recharts and Ant Design Charts.",
+                "SSR and SEO: Next.js App Router and Vite SSR on Express, metadata and Open Graph, sitemaps, Google Analytics, code splitting and lazy loading for a fast first load.",
+                "Deployment end to end: Docker and Docker Compose, nginx reverse proxy, PM2, CI/CD in GitHub Actions (self-hosted runners inside a closed network) and GitLab CI, separate dev, staging and production environments on Ubuntu servers.",
+                "The product side of the AI features, including the AI-text detector that shows a reviewer which passages a machine wrote; AI agents in the team's workflow — project rules, agent skills and MCP integrations for Figma and Linear across triage, planning, implementation and review."
             ],
             "company": "Innovation Development Agency under the Ministry of Higher Education, Science and Innovation",
             "partner": "Integrum team"
@@ -93,10 +93,10 @@
             "type": "Full-time · Offline",
             "summary": "Software company: web and mobile apps built from scratch, plus new features for products in development.",
             "bullets": [
-                "Developed web apps with React and cross-platform mobile apps with React Native and Expo, from an empty repository to a production release.",
-                "Delivered CRUD features end to end against the backend API using React Query, Redux Toolkit and MobX; added real-time updates over WebSocket.",
-                "Worked with the backend team to stabilise the API contract, which made frontend integration faster and more predictable.",
-                "Fixed critical design, functionality and performance bugs and tested every release, shortening the path to production."
+                "Web apps on React and cross-platform mobile apps on React Native and Expo, from an empty repository to a production release.",
+                "CRUD features end to end against the backend API with React Query, Redux Toolkit and MobX; real-time updates over WebSocket.",
+                "A stable API contract agreed with the backend team, which made frontend integration faster and more predictable.",
+                "Critical design, functionality and performance fixes, with every release tested before it shipped — a shorter path to production."
             ],
             "company": "Softwhere"
         },
@@ -105,10 +105,10 @@
             "type": "Full-time · Offline",
             "summary": "E-commerce products: online store applications for web, iOS and Android.",
             "bullets": [
-                "Developed an online store application for iOS and Android with React Native and Expo: catalogue, search, cart and checkout flows.",
-                "Designed the project structure and set up ESLint rules to keep the codebase clean and maintainable.",
-                "Built reusable UI components and state management with React, Redux Toolkit and MobX.",
-                "Proposed new features, took part in planning and technical decisions, and resolved bugs to keep shopping smooth for users."
+                "Online store application for iOS and Android on React Native and Expo: catalogue, search, cart and checkout flows.",
+                "Project structure and ESLint rules that keep the codebase clean and maintainable.",
+                "Reusable UI components and state management on React, Redux Toolkit and MobX.",
+                "New feature proposals, input into planning and technical decisions, and bug fixes that keep shopping smooth for users."
             ],
             "company": "Empire Soft"
         }
@@ -133,7 +133,7 @@
         },
         "anticopy": {
             "title": "Plagiarism & AI-text detection",
-            "description": "Upload a document and it marks borrowed passages and machine-written text with originality scores. I built the whole interface, including the AI-detection report that tells a reviewer which sentences came from a model."
+            "description": "Upload a document and it marks borrowed passages and machine-written text with originality scores. Scope: the whole interface, including the AI-detection report that tells a reviewer which sentences came from a model."
         },
         "id": {
             "title": "Single sign-on for the science ecosystem",
@@ -212,7 +212,7 @@
             "message": "Message",
             "placeholderName": "John Doe",
             "placeholderEmail": "you@company.com",
-            "placeholderMessage": "Tell me about the project or role…",
+            "placeholderMessage": "A few words about the project or role…",
             "send": "Send message",
             "hint": "Opens your mail client with the message pre-filled."
         }
@@ -236,10 +236,10 @@
         "items": {
             "hayat": "Hospital site with online appointment booking, built to keep patients out of the queue.",
             "banana": "Streaming app for films and series with personalised recommendations. 50k+ downloads on Google Play.",
-            "polytex": "Admin app for the Polytex laundry system. Fixed bugs, upgraded the libraries and improved performance.",
+            "polytex": "Admin app for the Polytex laundry system. Scope: bug fixes, library upgrades and performance improvements.",
             "lacasa": "Real-estate marketplace: owners post listings to sell or rent, buyers search and get in touch.",
             "kiber": "Contract management platform in the vein of Didox: create contracts, sign them with E-IMZO, accept or cancel online.",
-            "birmakonWeb": "Birmakon's website, now live at birmakon.uz. Built several of its pages and their API integrations as part of the frontend team.",
+            "birmakonWeb": "Birmakon's website, now live at birmakon.uz. Scope: several of its pages and their API integrations, as part of the frontend team.",
             "birmakonApp": "Online store app for iOS and Android: catalogue, search, cart and orders.",
             "modern": "Shopping app for iOS and Android built as lead developer: catalogue, chat and real-time order updates."
         }

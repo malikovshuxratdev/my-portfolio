@@ -14,9 +14,9 @@
         "eyebrow": "Frontend dasturchi · Toshkent, O'zbekiston",
         "available": "Live",
         "title1": "Veb va mobil mahsulotlar uchun",
-        "title2": "tez va qulay frontend quraman.",
-        "lead": "React, Next.js, React Native va TypeScript bo'yicha {{years}} yillik tijoriy tajribaga ega frontend dasturchiman. Production'gacha bo'lgan butun yo'lga javob beraman: Figma'dan komponent arxitekturasi, API integratsiyasi, SSR va SEO, so'ngra Docker, nginx va CI/CD orqali deploy.",
-        "ai": "AI agentlar va MCP bilan ishlash — kundalik ish jarayonimning bir qismi. Shu bilan birga AI foydalanuvchi o'rniga ishlaydigan interfeyslarni quraman.",
+        "title2": "tez va qulay frontend.",
+        "lead": "React, Next.js, React Native va TypeScript bo'yicha {{years}} yillik tijoriy tajribaga ega frontend dasturchi. Figma maketidan production'gacha butun yo'l: komponent arxitekturasi, API integratsiyasi, SSR va SEO, so'ngra Docker, nginx va CI/CD orqali deploy.",
+        "ai": "AI agentlar va MCP — kundalik ish jarayonining bir qismi; mahsulotlarda esa AI foydalanuvchi o'rniga ishlaydigan interfeyslar.",
         "ctaProjects": "Loyihalarni ko'rish",
         "ctaResume": "Rezyumeni yuklab olish",
         "stats": {
@@ -30,7 +30,7 @@
     "sections": {
         "experience": {
             "eyebrow": "Tajriba",
-            "title": "Qayerda ishlaganman",
+            "title": "Ish tajribasi",
             "lead": "To'rt yil: davlat innovatsiya agentligi, dasturiy ta'minot studiyasi va e-commerce mahsulot kompaniyasi."
         },
         "projects": {
@@ -43,7 +43,7 @@
         },
         "skills": {
             "eyebrow": "Vositalar",
-            "title": "Nimalar bilan ishlayman",
+            "title": "Texnologiyalar steki",
             "lead": "TypeScript va React'dan Docker va CI/CD'gacha — har bir relizning ortidagi stek."
         },
         "education": {
@@ -52,8 +52,8 @@
         },
         "contact": {
             "eyebrow": "Aloqa",
-            "title": "Keling, birga quramiz.",
-            "lead": "Loyiha, ish taklifi yoki shunchaki savolingiz bormi? Yozing — bir kun ichida javob beraman."
+            "title": "Keling, birga quraylik.",
+            "lead": "Loyiha, ish taklifi yoki shunchaki savolingiz bormi? Yozing — javob bir kun ichida."
         },
         "archive": {
             "eyebrow": "Arxiv",
@@ -75,15 +75,15 @@
         "ida": {
             "role": "Frontend dasturchi",
             "type": "To'liq stavka · Offline",
-            "summary": "Oliy ta'lim, fan va innovatsiyalar vazirligi huzuridagi agentlik. Milliy ilm-fan va innovatsiya ekotizimi frontendi: tadqiqotchilar, universitetlar va davlat organlari uchun ochiq portallar, shaxsiy kabinetlar va admin panellar. Integrum jamoasi tarkibida ishlayman — ilmiy.uz platformalari va InnoWeek agentlikning o'zi uchun, slib.uz, Anticopy, Tripogram va E-Taqriz esa Integrum bilan birga qurilgan.",
+            "summary": "Oliy ta'lim, fan va innovatsiyalar vazirligi huzuridagi agentlik. Milliy ilm-fan va innovatsiya ekotizimi frontendi: tadqiqotchilar, universitetlar va davlat organlari uchun ochiq portallar, shaxsiy kabinetlar va admin panellar. Integrum jamoasi tarkibida — ilmiy.uz platformalari va InnoWeek agentlikning o'zi uchun, slib.uz, Anticopy, Tripogram va E-Taqriz esa Integrum bilan birga qurilgan.",
             "bullets": [
-                "React, Next.js va TypeScript'da 15+ production platformaning frontendini quraman va qo'llab-quvvatlayman — loyiha sozlash va arxitekturadan relizgacha.",
-                "Figma dizaynlarini moslashuvchan, a11y va ko'p tilli interfeyslarga aylantiraman; shadcn/ui, Radix UI, Ant Design va Tailwind CSS asosida dizayn tokenlari bilan umumiy komponent kutubxonalari qurdim — yangi sahifalar tayyor bloklardan yig'iladi.",
-                "Ma'lumotlar qatlamini TanStack Query, Redux Toolkit, Zustand va Axios'da loyihalayman: Swagger/OpenAPI'dan tiplangan API mijozlari, JWT refresh interceptorlar, kesh va invalidatsiya, paginatsiya, optimistik yangilanishlar, yagona xatolik boshqaruvi.",
-                "React Hook Form va Zod/Yup bilan murakkab formalar (ko'p bosqichli oqimlar, dinamik maydonlar, qoralamani saqlash, saqlanmagan o'zgarishlar himoyasi) va Recharts hamda Ant Design Charts bilan analitik dashboardlar quraman.",
+                "React, Next.js va TypeScript'dagi 15+ production platforma frontendi — loyihani sozlash va arxitekturadan tortib reliz va qo'llab-quvvatlashgacha.",
+                "Figma dizaynlaridan moslashuvchan, a11y talablariga mos va ko'p tilli interfeyslar; shadcn/ui, Radix UI, Ant Design va Tailwind CSS asosida dizayn tokenli umumiy komponent kutubxonalari — yangi sahifalar tayyor bloklardan yig'iladi.",
+                "TanStack Query, Redux Toolkit, Zustand va Axios'dagi ma'lumotlar qatlami: Swagger/OpenAPI'dan tiplangan API mijozlari, JWT refresh interceptorlar, kesh va invalidatsiya, paginatsiya, optimistik yangilanishlar, yagona xatolik boshqaruvi.",
+                "React Hook Form va Zod/Yup'dagi murakkab formalar (ko'p bosqichli oqimlar, dinamik maydonlar, qoralamani saqlash, saqlanmagan o'zgarishlar himoyasi) hamda Recharts va Ant Design Charts'dagi analitik dashboardlar.",
                 "SSR va SEO: Next.js App Router va Express'dagi Vite SSR, metadata va Open Graph, sitemap, Google Analytics, tez birinchi yuklanish uchun code splitting va lazy loading.",
-                "Deploy'ga to'liq javob beraman: Docker va Docker Compose, nginx reverse proxy, PM2, GitHub Actions (yopiq tarmoqdagi self-hosted runnerlar) va GitLab CI, Ubuntu serverlarda alohida dev, staging va production muhitlari.",
-                "AI funksiyalarining mahsulot tomonini qurdim — jumladan, taqrizchiga matnning qaysi qismini mashina yozganini ko'rsatadigan AI-matn detektorini; hamda jamoaning ish jarayoniga AI agentlarni olib kirdim: loyiha qoidalari, agent skill'lari va Figma hamda Linear uchun MCP integratsiyalari, triaj, rejalashtirish, amalga oshirish va review bosqichlarida."
+                "Deploy boshidan oxirigacha: Docker va Docker Compose, nginx reverse proxy, PM2, GitHub Actions (yopiq tarmoqdagi self-hosted runnerlar) va GitLab CI, Ubuntu serverlarda alohida dev, staging va production muhitlari.",
+                "AI funksiyalarining mahsulot tomoni — jumladan, taqrizchiga matnning qaysi qismini mashina yozganini ko'rsatadigan AI-matn detektori; jamoa ish jarayonida AI agentlar: loyiha qoidalari, agent skill'lari va Figma hamda Linear uchun MCP integratsiyalari — triaj, rejalashtirish, amalga oshirish va review bosqichlarida."
             ],
             "company": "Oliy ta'lim, fan va innovatsiyalar vazirligi huzuridagi Innovatsion rivojlanish agentligi",
             "partner": "Integrum jamoasi"
@@ -93,10 +93,10 @@
             "type": "To'liq stavka · Offline",
             "summary": "Dasturiy ta'minot kompaniyasi: noldan qurilgan veb va mobil ilovalar hamda ishlab chiqilayotgan mahsulotlar uchun yangi funksiyalar.",
             "bullets": [
-                "React'da veb ilovalar va React Native hamda Expo'da kross-platforma mobil ilovalarni bo'sh repozitoriydan production relizgacha ishlab chiqdim.",
-                "React Query, Redux Toolkit va MobX yordamida backend API bilan CRUD funksiyalarni boshidan oxirigacha yetkazdim; WebSocket orqali real vaqt yangilanishlarini qo'shdim.",
-                "Backend jamoasi bilan API shartnomasini barqarorlashtirdim — frontend integratsiyasi tezroq va bashorat qilinadigan bo'ldi.",
-                "Dizayn, funksionallik va unumdorlik bo'yicha kritik xatolarni tuzatdim va har bir relizni sinovdan o'tkazdim — production'ga yo'l qisqardi."
+                "React'dagi veb ilovalar va React Native hamda Expo'dagi kross-platforma mobil ilovalar — bo'sh repozitoriydan production relizgacha.",
+                "React Query, Redux Toolkit va MobX yordamida backend API bilan to'liq CRUD funksiyalar; WebSocket orqali real vaqt yangilanishlari.",
+                "Backend jamoasi bilan kelishilgan barqaror API shartnomasi — frontend integratsiyasi tezroq va bashorat qilinadigan bo'ldi.",
+                "Dizayn, funksionallik va unumdorlik bo'yicha kritik xatolarni tuzatish va har bir relizni sinovdan o'tkazish — production'ga yo'l qisqardi."
             ],
             "company": "Softwhere"
         },
@@ -105,10 +105,10 @@
             "type": "To'liq stavka · Offline",
             "summary": "E-commerce mahsulotlar: veb, iOS va Android uchun onlayn do'kon ilovalari.",
             "bullets": [
-                "React Native va Expo'da iOS va Android uchun onlayn do'kon ilovasini ishlab chiqdim: katalog, qidiruv, savat va checkout oqimlari.",
-                "Kod bazasi toza va qo'llab-quvvatlanadigan bo'lishi uchun loyiha tuzilmasini loyihaladim va ESLint qoidalarini sozladim.",
-                "React, Redux Toolkit va MobX bilan qayta ishlatiladigan UI komponentlar va holat boshqaruvini qurdim.",
-                "Yangi funksiyalarni taklif qildim, rejalashtirish va texnik qarorlarda ishtirok etdim, foydalanuvchilar uchun xaridni silliq saqlash uchun xatolarni bartaraf etdim."
+                "React Native va Expo'dagi iOS va Android uchun onlayn do'kon ilovasi: katalog, qidiruv, savat va checkout oqimlari.",
+                "Kod bazasini toza va qo'llab-quvvatlanadigan holda saqlaydigan loyiha tuzilmasi va ESLint qoidalari.",
+                "React, Redux Toolkit va MobX asosidagi qayta ishlatiladigan UI komponentlar va holat boshqaruvi.",
+                "Yangi funksiyalar bo'yicha takliflar, rejalashtirish va texnik qarorlarda ishtirok, foydalanuvchilar uchun xaridni silliq saqlaydigan xato tuzatishlar."
             ],
             "company": "Empire Soft"
         }
@@ -133,7 +133,7 @@
         },
         "anticopy": {
             "title": "Plagiat va AI matnini aniqlash",
-            "description": "Hujjatni yuklaysiz — u o'zlashtirilgan parchalar va mashina yozgan matnni originallik ko'rsatkichlari bilan belgilab beradi. Butun interfeysni qurdim, jumladan taqrizchiga qaysi jumlalar modeldan kelganini aytadigan AI-aniqlash hisobotini."
+            "description": "Hujjatni yuklaysiz — u o'zlashtirilgan parchalar va mashina yozgan matnni originallik ko'rsatkichlari bilan belgilab beradi. Ko'lam: butun interfeys, jumladan taqrizchiga qaysi jumlalar modeldan kelganini ko'rsatadigan AI-aniqlash hisoboti."
         },
         "id": {
             "title": "Ilmiy ekotizim uchun yagona kirish",
@@ -236,10 +236,10 @@
         "items": {
             "hayat": "Shifoxona sayti va onlayn navbat olish tizimi — bemorlar navbatda turmasligi uchun.",
             "banana": "Film va seriallar uchun striming ilovasi, shaxsiy tavsiyalar bilan. Google Play'da 50 mingdan ortiq yuklab olish.",
-            "polytex": "Polytex kir yuvish tizimi uchun admin ilova. Xatolarni tuzatdim, kutubxonalarni yangiladim va unumdorlikni oshirdim.",
+            "polytex": "Polytex kir yuvish tizimi uchun admin ilova. Ko'lam: xatolarni tuzatish, kutubxonalarni yangilash va unumdorlikni oshirish.",
             "lacasa": "Ko'chmas mulk platformasi: e'lon joylash, sotish yoki ijaraga berish, xaridorlar uchun qidiruv va aloqa.",
             "kiber": "Didox uslubidagi shartnoma boshqaruv platformasi: shartnoma yaratish, E-IMZO bilan imzolash, onlayn qabul qilish yoki bekor qilish.",
-            "birmakonWeb": "Birmakon sayti, hozir birmakon.uz manzilida. Frontend jamoasi tarkibida bir nechta sahifa va ularning API integratsiyalarini qurdim.",
+            "birmakonWeb": "Birmakon sayti, hozir birmakon.uz manzilida. Ko'lam: frontend jamoasi tarkibida bir nechta sahifa va ularning API integratsiyalari.",
             "birmakonApp": "iOS va Android uchun onlayn do'kon ilovasi: katalog, qidiruv, savat va buyurtmalar.",
             "modern": "Yetakchi dasturchi sifatida qurilgan iOS va Android uchun xarid ilovasi: katalog, chat va real vaqtda buyurtma yangilanishlari."
         }
