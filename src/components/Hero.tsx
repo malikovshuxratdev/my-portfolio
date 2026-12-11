@@ -88,6 +88,8 @@ export function Hero() {
                     <div className="absolute -right-6 -top-6 -z-10 h-40 w-40 rounded-full bg-accent/20 blur-3xl" aria-hidden />
                     <img
                         src="/me.webp"
+                        srcSet="/me-480.webp 480w, /me.webp 720w"
+                        sizes="(min-width: 1024px) 384px, (min-width: 640px) 320px, 272px"
                         alt={PROFILE.name}
                         width={720}
                         height={720}

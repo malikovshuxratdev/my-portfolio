@@ -11,6 +11,7 @@ Personal portfolio of **Shukhrat Malikov**, frontend developer (React · Next.js
 - **Motion** for scroll reveals and page-load choreography
 - **i18next** — English and Uzbek, bundled so translations never flash
 - **lucide-react** icons
+- Self-hosted variable fonts (Fontsource): Bricolage Grotesque, Onest, JetBrains Mono — no third-party request before first paint
 
 ## Structure
 
