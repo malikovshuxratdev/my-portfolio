@@ -2,12 +2,16 @@ import { ArrowDown, FileDown } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 import { MARQUEE, PROFILE } from '@/data/profile';
+import { useMediaQuery } from '@/hooks/useMediaQuery';
 
 const ease = [0.16, 1, 0.3, 1] as const;
 
 export function Hero() {
     const { t } = useTranslation();
     const reduce = useReducedMotion();
+    // The photo only earns its place beside the text; stacked under it on a phone it's just scrolling.
+    // Left out of the page, not hidden with CSS, so small screens don't download it either.
+    const showPhoto = useMediaQuery('(min-width: 1024px)');
     const rise = (delay: number) => ({
         initial: reduce ? false : { opacity: 0, y: 28 },
         animate: { opacity: 1, y: 0 },
@@ -29,7 +33,8 @@ export function Hero() {
                 aria-hidden
             />
 
-            <div className="container-page grid items-end gap-14 lg:grid-cols-[1.4fr_1fr]">
+            {/* On wide screens the photo sits level with the name, not at the foot of the column. */}
+            <div className="container-page grid items-end gap-14 lg:grid-cols-[1.4fr_1fr] lg:items-start">
                 <div>
                     <motion.div {...rise(0)} className="flex flex-wrap items-center gap-3">
                         <span className="eyebrow">{t('hero.eyebrow')}</span>
@@ -78,29 +83,31 @@ export function Hero() {
                     </motion.dl>
                 </div>
 
-                <motion.figure
-                    initial={reduce ? false : { opacity: 0, scale: 0.94, rotate: 2 }}
-                    animate={{ opacity: 1, scale: 1, rotate: 0 }}
-                    transition={{ duration: 1.1, delay: 0.25, ease }}
-                    className="relative mx-auto w-full max-w-[17rem] sm:max-w-xs lg:max-w-sm"
-                >
-                    <div className="absolute -inset-3 -z-10 rounded-[2rem] border border-line" aria-hidden />
-                    <div className="absolute -right-6 -top-6 -z-10 h-40 w-40 rounded-full bg-accent/20 blur-3xl" aria-hidden />
-                    <img
-                        src="/me.webp"
-                        srcSet="/me-480.webp 480w, /me.webp 720w"
-                        sizes="(min-width: 1024px) 384px, (min-width: 640px) 320px, 272px"
-                        alt={PROFILE.name}
-                        width={720}
-                        height={720}
-                        fetchPriority="high"
-                        className="aspect-square w-full rounded-[1.6rem] object-cover object-top grayscale-[15%] contrast-[1.04]"
-                    />
-                    <figcaption className="absolute -bottom-5 left-3 right-3 rounded-2xl border border-line bg-card/90 px-3.5 py-3 shadow-xl backdrop-blur sm:left-4 sm:right-4 sm:px-4">
-                        <div className="text-[13px] font-medium sm:text-sm">{t('hero.photoRole')}</div>
-                        <div className="text-[11px] leading-snug text-muted sm:text-xs">{t('hero.photoOrg')} · 2025 →</div>
-                    </figcaption>
-                </motion.figure>
+                {showPhoto && (
+                    <motion.figure
+                        initial={reduce ? false : { opacity: 0, scale: 0.94, rotate: 2 }}
+                        animate={{ opacity: 1, scale: 1, rotate: 0 }}
+                        transition={{ duration: 1.1, delay: 0.25, ease }}
+                        className="relative mx-auto mt-16 w-full max-w-sm"
+                    >
+                        <div className="absolute -inset-3 -z-10 rounded-[2rem] border border-line" aria-hidden />
+                        <div className="absolute -right-6 -top-6 -z-10 h-40 w-40 rounded-full bg-accent/20 blur-3xl" aria-hidden />
+                        <img
+                            src="/me.webp"
+                            srcSet="/me-480.webp 480w, /me.webp 720w"
+                            sizes="384px"
+                            alt={PROFILE.name}
+                            width={720}
+                            height={720}
+                            fetchPriority="high"
+                            className="aspect-square w-full rounded-[1.6rem] object-cover object-top grayscale-[15%] contrast-[1.04]"
+                        />
+                        <figcaption className="absolute -bottom-5 left-3 right-3 rounded-2xl border border-line bg-card/90 px-3.5 py-3 shadow-xl backdrop-blur sm:left-4 sm:right-4 sm:px-4">
+                            <div className="text-[13px] font-medium sm:text-sm">{t('hero.photoRole')}</div>
+                            <div className="text-[11px] leading-snug text-muted sm:text-xs">{t('hero.photoOrg')} · 2025 →</div>
+                        </figcaption>
+                    </motion.figure>
+                )}
             </div>
 
             <motion.div {...rise(0.6)} className="marquee mt-16 border-y border-line py-4 sm:mt-20" aria-hidden>
