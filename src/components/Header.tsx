@@ -1,16 +1,23 @@
 import { FileDown, Menu, Moon, Sun, X } from 'lucide-react';
-import { AnimatePresence, motion } from 'motion/react';
+import { AnimatePresence, motion, useReducedMotion, useScroll, useSpring } from 'motion/react';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { NAV_ITEMS, PROFILE } from '@/data/profile';
+import { useActiveSection } from '@/hooks/useActiveSection';
 import { useTheme } from '@/hooks/useTheme';
 import { cn } from '@/lib/cn';
+
+const NAV_IDS = NAV_ITEMS.map((item) => item.id);
 
 export function Header() {
     const { t, i18n } = useTranslation();
     const { theme, toggle } = useTheme();
     const [open, setOpen] = useState(false);
     const [scrolled, setScrolled] = useState(false);
+    const active = useActiveSection(NAV_IDS);
+    const reduce = useReducedMotion();
+    const { scrollYProgress } = useScroll();
+    const progress = useSpring(scrollYProgress, { stiffness: 220, damping: 40, restDelta: 0.001 });
 
     useEffect(() => {
         const onScroll = () => setScrolled(window.scrollY > 12);
@@ -37,6 +44,11 @@ export function Header() {
                 scrolled ? 'border-b border-line bg-bg/80 backdrop-blur-xl' : 'bg-transparent'
             )}
         >
+            <motion.div
+                aria-hidden
+                className="absolute inset-x-0 top-0 h-0.5 origin-left bg-accent"
+                style={{ scaleX: reduce ? scrollYProgress : progress }}
+            />
             <div className="container-page flex h-16 items-center justify-between">
                 <a href="#top" className="font-display text-lg font-bold tracking-tight" aria-label="Home">
                     SM<span className="text-accent">.</span>
@@ -47,9 +59,20 @@ export function Header() {
                         <a
                             key={item.id}
                             href={`#${item.id}`}
-                            className="text-sm text-muted transition-colors hover:text-fg"
+                            aria-current={active === item.id ? 'true' : undefined}
+                            className={cn(
+                                'relative text-sm transition-colors hover:text-fg',
+                                active === item.id ? 'text-fg' : 'text-muted'
+                            )}
                         >
                             {t(item.key)}
+                            <span
+                                aria-hidden
+                                className={cn(
+                                    'absolute -bottom-2 left-1/2 h-1 w-1 -translate-x-1/2 rounded-full bg-accent transition-all duration-300',
+                                    active === item.id ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
+                                )}
+                            />
                         </a>
                     ))}
                 </nav>
@@ -120,7 +143,11 @@ export function Header() {
                                     key={item.id}
                                     href={`#${item.id}`}
                                     onClick={() => setOpen(false)}
-                                    className="flex items-center justify-between border-b border-line py-4 font-display text-2xl font-semibold"
+                                    aria-current={active === item.id ? 'true' : undefined}
+                                    className={cn(
+                                        'flex items-center justify-between border-b border-line py-4 font-display text-2xl font-semibold',
+                                        active === item.id && 'text-accent'
+                                    )}
                                 >
                                     {t(item.key)}
                                     <span className="font-mono text-xs text-muted">0{i + 1}</span>
