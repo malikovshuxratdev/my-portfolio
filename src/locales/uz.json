@@ -75,7 +75,7 @@
         "ida": {
             "role": "Frontend dasturchi",
             "type": "To'liq stavka · Offline",
-            "summary": "Oliy ta'lim, fan va innovatsiyalar vazirligi huzuridagi agentlik. Milliy ilm-fan va innovatsiya ekotizimi frontendi: tadqiqotchilar, universitetlar va davlat organlari uchun ochiq portallar, shaxsiy kabinetlar va admin panellar. Integrum jamoasi tarkibida — ilmiy.uz platformalari va InnoWeek agentlikning o'zi uchun, anjumanlar.uz, slib.uz, Anticopy, Tripogram va E-Taqriz esa Integrum bilan birga qurilgan.",
+            "summary": "Ta'lim va ilm-fan vazirligi huzuridagi agentlik. Milliy ilm-fan va innovatsiya ekotizimi frontendi: tadqiqotchilar, universitetlar va davlat organlari uchun ochiq portallar, shaxsiy kabinetlar va admin panellar. Integrum jamoasi tarkibida — ilmiy.uz platformalari va InnoWeek agentlikning o'zi uchun, anjumanlar.uz, slib.uz, Anticopy, Tripogram va E-Taqriz esa Integrum bilan birga qurilgan.",
             "bullets": [
                 "React, Next.js va TypeScript'dagi 15+ production platforma frontendi — loyihani sozlash va arxitekturadan tortib reliz va qo'llab-quvvatlashgacha.",
                 "Figma dizaynlaridan moslashuvchan, a11y talablariga mos va ko'p tilli interfeyslar; shadcn/ui, Radix UI, Ant Design va Tailwind CSS asosida dizayn tokenli umumiy komponent kutubxonalari — yangi sahifalar tayyor bloklardan yig'iladi.",
@@ -85,7 +85,7 @@
                 "Deploy boshidan oxirigacha: Docker va Docker Compose, nginx reverse proxy, PM2, GitHub Actions (yopiq tarmoqdagi self-hosted runnerlar) va GitLab CI, Ubuntu serverlarda alohida dev, staging va production muhitlari.",
                 "AI funksiyalarining mahsulot tomoni — jumladan, taqrizchiga matnning qaysi qismini mashina yozganini ko'rsatadigan AI-matn detektori; jamoa ish jarayonida AI agentlar: loyiha qoidalari, agent skill'lari va Figma hamda Linear uchun MCP integratsiyalari — triaj, rejalashtirish, amalga oshirish va review bosqichlarida."
             ],
-            "company": "Oliy ta'lim, fan va innovatsiyalar vazirligi huzuridagi Innovatsion rivojlanish agentligi",
+            "company": "O'zbekiston Respublikasi Ta'lim va ilm-fan vazirligi huzuridagi Innovatsion rivojlanish agentligi",
             "partner": "Integrum jamoasi"
         },
         "softwhere": {
