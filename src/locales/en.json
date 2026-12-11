@@ -220,7 +220,8 @@
             "placeholderMessage": "A few words about the project or role…",
             "send": "Send message",
             "hint": "Opens your mail client with the message pre-filled."
-        }
+        },
+        "locationValue": "Tashkent, Uzbekistan"
     },
     "footer": {
         "rights": "© {{year}} Shukhrat Malikov. Built with React, Vite and Tailwind CSS.",

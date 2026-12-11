@@ -50,7 +50,8 @@ function JobCard({ job, index }: { job: Job; index: number }) {
                             <h3 className="font-display text-xl font-semibold tracking-tight sm:text-3xl">
                                 {t(`experience.${job.id}.role`)}
                             </h3>
-                            <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
+                            {/* Stacked on phones: a wrapped "·" would start the next line. */}
+                            <div className="mt-2 flex flex-col items-start gap-y-1 text-sm text-muted sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-3">
                                 {job.url ? (
                                     <a
                                         href={job.url}
@@ -66,7 +67,9 @@ function JobCard({ job, index }: { job: Job; index: number }) {
                                 )}
                                 {job.partnerUrl && (
                                     <>
-                                        <span aria-hidden>·</span>
+                                        <span aria-hidden className="hidden sm:inline">
+                                            ·
+                                        </span>
                                         <a
                                             href={job.partnerUrl}
                                             target="_blank"
@@ -78,9 +81,8 @@ function JobCard({ job, index }: { job: Job; index: number }) {
                                         </a>
                                     </>
                                 )}
-                                <span aria-hidden>·</span>
-                                <span>{t(`experience.${job.id}.type`)}</span>
                             </div>
+                            <p className="mt-1 text-sm text-muted">{t(`experience.${job.id}.type`)}</p>
                         </div>
                     </div>
 

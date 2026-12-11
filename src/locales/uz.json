@@ -170,18 +170,18 @@
         }
     },
     "skills": {
-        "languages": "Languages",
-        "web": "Web",
-        "mobile": "Mobile",
-        "ui": "UI libraries",
-        "state": "State & API",
-        "forms": "Forms, charts, i18n",
-        "seo": "SEO & speed",
-        "architecture": "Architecture",
+        "languages": "Dasturlash tillari",
+        "web": "Veb",
+        "mobile": "Mobil",
+        "ui": "UI kutubxonalar",
+        "state": "Holat va API",
+        "forms": "Formalar, grafiklar, i18n",
+        "seo": "SEO va tezlik",
+        "architecture": "Arxitektura",
         "devops": "DevOps",
         "backend": "Backend",
-        "ai": "AI products",
-        "tools": "Tools"
+        "ai": "AI mahsulotlar",
+        "tools": "Vositalar"
     },
     "education": {
         "degree": "Bakalavr, Elektr muhandisligi (Tarmoqlar)",
@@ -220,7 +220,8 @@
             "placeholderMessage": "Loyiha yoki ish taklifi haqida yozing…",
             "send": "Xabar yuborish",
             "hint": "Xabar tayyor holda pochta ilovangizda ochiladi."
-        }
+        },
+        "locationValue": "Toshkent, O'zbekiston"
     },
     "footer": {
         "rights": "© {{year}} Shukhrat Malikov. React, Vite va Tailwind CSS'da qurilgan.",

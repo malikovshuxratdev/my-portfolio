@@ -89,7 +89,7 @@ export function Contact() {
                                     <span className="block font-mono text-[11px] uppercase tracking-widest text-muted">
                                         {t('contact.location')}
                                     </span>
-                                    <span className="block text-sm font-medium sm:text-base">{PROFILE.location}</span>
+                                    <span className="block text-sm font-medium sm:text-base">{t('contact.locationValue')}</span>
                                 </span>
                             </div>
                         </div>
